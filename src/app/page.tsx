@@ -12,6 +12,7 @@ import BucketList from "@/components/sections/BucketList";
 import OpenWhenEnvelopes from "@/components/sections/OpenWhenEnvelopes";
 import NightSky from "@/components/sections/NightSky";
 import BouquetCreator from "@/components/sections/BouquetCreator";
+import ValentineWeek from '@/components/sections/ValentineWeek';
 
 export default function Home() {
     return (
@@ -29,6 +30,7 @@ export default function Home() {
             <OpenWhenEnvelopes />
             <NightSky />
             <BouquetCreator />
+            <ValentineWeek />
             <Proposal />
 
             <footer className="py-8 text-center text-gray-500 text-sm bg-white">
